@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citas - Dental Paco</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Consultorio Dental Paco</h1>
+    </header>
+
+    <main>
+        <section class="contenedor">
+            <h2>Agendar Cita</h2>
+            <form action="procesar.php" method="POST">
+                <div class="group">
+                    <label for="paciente">Nombre del Paciente:</label>
+                    <input type="text" id="paciente" name="paciente" placeholder="Ej. Juan Pérez" required>
+                </div>
+
+                <div class="group">
+                    <label for="fecha">Fecha de la Cita:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                <div class="group">
+                    <label for="hora">Hora de la Cita:</label>
+                    <select id="hora" name="hora">
+                        <option value="09:00">09:00 AM</option>
+                        <option value="10:00">10:00 AM</option>
+                        <option value="11:00">11:00 AM</option>
+                        <option value="12:00">12:00 PM</option>
+                        <option value="11:00">13:00 PM</option>
+                        <option value="14:00">14:00 PM</option>
+                        <option value="15:00">15:00 PM</option>
+                    </select>
+                </div>
+                <div class="group">
+                    <label for="servicio">Servicio:</label>
+                    <select id="servicio" name="servicio">
+                        <option value="Limpieza Dental">Limpieza Dental</option>
+                        <option value="Extracción">Extracción</option>
+                        <option value="Chequeo General">Chequeo General</option>
+                    </select>
+                </div>
+
+                <button type="submit">Reservar Ahora</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Consultorio Dental Paco</p>
+    </footer>
+
+</body>
+</html>
